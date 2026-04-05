@@ -155,7 +155,7 @@ class Particles {
             
             this.ctx.beginPath();
             this.ctx.arc(particle.x, particle.y, particle.size, 0, Math.PI * 2);
-            this.ctx.fillStyle = `rgba(99, 102, 241, ${particle.opacity})`;
+            this.ctx.fillStyle = `rgba(102, 155, 188, ${particle.opacity})`;
             this.ctx.fill();
         });
         
