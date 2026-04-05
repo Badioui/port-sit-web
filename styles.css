@@ -187,7 +187,7 @@ nav {
 }
 
 .bg-slate-950 {
-    background-color: var(--molten-lava) !important;
+    background-color: rgba(102, 155, 188, 0.15) !important; /* light steel-blue */
 }
 
 .border-slate-700 {
@@ -196,13 +196,31 @@ nav {
 
 input::placeholder,
 textarea::placeholder {
-    color: var(--text-muted) !important;
-    opacity: 0.7 !important;
+    color: var(--text-default) !important;
+    opacity: 0.6 !important;
 }
 
 .placeholder-slate-400::placeholder {
-    color: var(--text-muted) !important;
-    opacity: 0.7 !important;
+    color: var(--text-default) !important;
+    opacity: 0.6 !important;
+}
+
+/* Form label visibility fix for light theme */
+#contact h4,
+#contact p {
+    color: var(--text-default) !important;
+}
+
+#contact input,
+#contact textarea {
+    background-color: rgba(0, 48, 73, 0.9) !important;
+    color: var(--papaya-whip) !important;
+    border-color: var(--steel-blue) !important;
+}
+
+#contact button {
+    background-color: var(--accent-red) !important;
+    color: #fff !important;
 }
 
 /* Preloader */
